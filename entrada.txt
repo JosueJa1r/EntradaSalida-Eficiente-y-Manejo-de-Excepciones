@@ -1,0 +1,9 @@
+Josue,invalido
+Juan,25
+Maria,17
+Pedro,30
+Ana,18
+Luis,45
+Sofia,22
+Carlos,invalido
+Elena,15

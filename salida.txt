@@ -1,0 +1,4 @@
+Nombre: Juan, Edad: 25
+Nombre: Pedro, Edad: 30
+Nombre: Luis, Edad: 45
+Nombre: Sofia, Edad: 22
